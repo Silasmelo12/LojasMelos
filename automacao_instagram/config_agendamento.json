@@ -1,0 +1,11 @@
+{
+    "pasta_origem": "../a postar",
+    "pasta_destino": "../postado",
+    "data_inicio": "1_semana",
+    "horarios": [
+        "09:00"
+    ],
+    "intervalo_dias": 1,
+    "mover_apos_agendar": true,
+    "tempo_espera_pos_programar": 10
+}

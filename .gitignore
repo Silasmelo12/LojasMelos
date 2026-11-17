@@ -1,0 +1,27 @@
+# Arquivos de midia pesados
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wmv
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.iso
+
+# Ambientes virtuais e dependencias
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
